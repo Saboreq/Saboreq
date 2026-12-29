@@ -4,7 +4,7 @@
 
 ### Independent Software Developer behind Saboreq
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Professional+websites+and+web+applications;Windows+tools+in+Rust+and+.NET;Roblox+systems+with+server-side+validation;Focused+software+built+to+solve+real+problems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Web+applications+with+accounts+and+data;Windows+tools+in+Rust+and+.NET;Roblox+systems+with+server-side+validation;Focused+software+built+to+solve+real+problems)](https://git.io/typing-svg)
 
 I build focused software for businesses, creators, and development teams.
 
@@ -21,7 +21,6 @@ I build focused software for businesses, creators, and development teams.
 
 ### Services
 
-- **Professional websites** — responsive business sites, product pages, portfolios, and landing pages
 - **Web applications** — authentication, dashboards, databases, APIs, and custom workflows
 - **Windows tools** — Rust and C#/.NET utilities, integrations, data processing, and workflow automation
 - **Roblox systems** — modular Luau systems, persistent data, interfaces, and server-side logic
@@ -42,25 +41,6 @@ An open-source Windows app for uploading, browsing, and managing files in Cloudf
 
 [Latest release](https://github.com/Saboreq/CloudflareR2Uploader/releases/latest) · [Source code](https://github.com/Saboreq/CloudflareR2Uploader)
 
-### [RenderHalo](https://github.com/Saboreq/renderhalo-showcase)
-
-A web workspace for comparing the images of several AI models, choosing a favorite, and generating video.
-
-- Compares results before it reveals which model made them
-- Built around the Higgsfield API
-
-[Live application](https://www.renderhalo.xyz) · [Product showcase](https://github.com/Saboreq/renderhalo-showcase)
-
-### [SabHaven](https://github.com/Saboreq/SabHaven)
-
-An invite-only file portal for controlled public downloads and owner-only private storage.
-
-- Server-enforced access control for files and complete folder trees
-- Member uploads, virtual folders, expiring downloads, and invitation management
-- Production deployment with documented security boundaries and limitations
-
-[Live application](https://files.saboreq.xyz) · [Source code](https://github.com/Saboreq/SabHaven)
-
 ### [SabTrace](https://github.com/Saboreq/SabTrace)
 
 A lightweight cross-platform log analysis tool built in modern C++.
@@ -70,15 +50,6 @@ A lightweight cross-platform log analysis tool built in modern C++.
 - Available as versioned downloads for Windows, Linux, and macOS
 
 [Latest release](https://github.com/Saboreq/SabTrace/releases/latest) · [Source code](https://github.com/Saboreq/SabTrace)
-
-### [EDTrade](https://github.com/Saboreq/EDTrade)
-
-A market explorer and multi-stop trade planner for the game Elite Dangerous.
-
-- Plans routes around the ship's cargo, jump range, and budget
-- Uses community market data and shows how old each price is
-
-[Live application](https://edtrade.vercel.app) · [Source code](https://github.com/Saboreq/EDTrade)
 
 ### [Saboreq Portfolio](https://github.com/Saboreq/BIO)
 
@@ -117,7 +88,7 @@ My public portfolio website, presenting services, project case studies, estimate
 
 ## Start a project
 
-I am available for clearly scoped websites, web applications, Windows tools, and Roblox systems.
+I am available for clearly scoped web applications, Windows tools, and Roblox systems.
 
 <div align="center">
 
