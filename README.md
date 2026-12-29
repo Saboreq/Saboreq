@@ -4,7 +4,7 @@
 
 ### Independent Software Developer behind Saboreq
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Professional+websites+and+web+applications;Windows+.NET+tools+and+workflow+automation;Roblox+systems+with+server-side+validation;Focused+software+built+to+solve+real+problems)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Professional+websites+and+web+applications;Windows+tools+in+Rust+and+.NET;Roblox+systems+with+server-side+validation;Focused+software+built+to+solve+real+problems)](https://git.io/typing-svg)
 
 I build focused software for businesses, creators, and development teams.
 
@@ -23,7 +23,7 @@ I build focused software for businesses, creators, and development teams.
 
 - **Professional websites** — responsive business sites, product pages, portfolios, and landing pages
 - **Web applications** — authentication, dashboards, databases, APIs, and custom workflows
-- **Windows tools** — C#/.NET utilities, integrations, data processing, and workflow automation
+- **Windows tools** — Rust and C#/.NET utilities, integrations, data processing, and workflow automation
 - **Roblox systems** — modular Luau systems, persistent data, interfaces, and server-side logic
 
 Commercial projects are scoped in writing and invoiced through my registered business.
@@ -31,6 +31,25 @@ Commercial projects are scoped in writing and invoiced through my registered bus
 ---
 
 ## Selected work
+
+### [Cloudflare R2 Uploader](https://github.com/Saboreq/CloudflareR2Uploader)
+
+An open-source Windows app for uploading, browsing, and managing files in Cloudflare R2 storage.
+
+- Uploads large files in parts, and continues them after a cancel or restart
+- Folder browsing, previews, downloads, and several bucket profiles, with the access keys encrypted by Windows
+- Version 1 was built with .NET; version 2 is a complete rewrite in Rust
+
+[Latest release](https://github.com/Saboreq/CloudflareR2Uploader/releases/latest) · [Source code](https://github.com/Saboreq/CloudflareR2Uploader)
+
+### [RenderHalo](https://github.com/Saboreq/renderhalo-showcase)
+
+A web workspace for comparing the images of several AI models, choosing a favorite, and generating video.
+
+- Compares results before it reveals which model made them
+- Built around the Higgsfield API
+
+[Live application](https://www.renderhalo.xyz) · [Product showcase](https://github.com/Saboreq/renderhalo-showcase)
 
 ### [SabHaven](https://github.com/Saboreq/SabHaven)
 
@@ -52,6 +71,15 @@ A lightweight cross-platform log analysis tool built in modern C++.
 
 [Latest release](https://github.com/Saboreq/SabTrace/releases/latest) · [Source code](https://github.com/Saboreq/SabTrace)
 
+### [EDTrade](https://github.com/Saboreq/EDTrade)
+
+A market explorer and multi-stop trade planner for the game Elite Dangerous.
+
+- Plans routes around the ship's cargo, jump range, and budget
+- Uses community market data and shows how old each price is
+
+[Live application](https://edtrade.vercel.app) · [Source code](https://github.com/Saboreq/EDTrade)
+
 ### [Saboreq Portfolio](https://github.com/Saboreq/BIO)
 
 My public portfolio website, presenting services, project case studies, estimated pricing, and a direct quote flow.
@@ -64,6 +92,7 @@ My public portfolio website, presenting services, project case studies, estimate
 
 <div align="center">
 
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -88,7 +117,7 @@ My public portfolio website, presenting services, project case studies, estimate
 
 ## Start a project
 
-I am available for clearly scoped websites, web applications, Windows .NET tools, and Roblox systems.
+I am available for clearly scoped websites, web applications, Windows tools, and Roblox systems.
 
 <div align="center">
 
